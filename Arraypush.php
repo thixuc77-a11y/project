@@ -203,6 +203,5 @@ foreach($sanpham as $index=>$sp){
 ?>
 
 </table>
-
 </body>
 </html>
